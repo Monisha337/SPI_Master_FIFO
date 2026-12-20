@@ -1,0 +1,1 @@
+This project implements a configurable SPI Master with integrated TX and RX FIFOs using Verilog.
