@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="rx_fifo_sim.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_rx_fifo" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="51" />
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/wr_en" type="logic">
+      <obj_property name="ElementShortName">wr_en</obj_property>
+      <obj_property name="ObjectShortName">wr_en</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/rd_en" type="logic">
+      <obj_property name="ElementShortName">rd_en</obj_property>
+      <obj_property name="ObjectShortName">rd_en</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/data_in" type="array">
+      <obj_property name="ElementShortName">data_in[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/data_out" type="array">
+      <obj_property name="ElementShortName">data_out[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_out[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/full" type="logic">
+      <obj_property name="ElementShortName">full</obj_property>
+      <obj_property name="ObjectShortName">full</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/empty" type="logic">
+      <obj_property name="ElementShortName">empty</obj_property>
+      <obj_property name="ObjectShortName">empty</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/overflow" type="logic">
+      <obj_property name="ElementShortName">overflow</obj_property>
+      <obj_property name="ObjectShortName">overflow</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/underflow" type="logic">
+      <obj_property name="ElementShortName">underflow</obj_property>
+      <obj_property name="ObjectShortName">underflow</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/occupancy" type="array">
+      <obj_property name="ElementShortName">occupancy[4:0]</obj_property>
+      <obj_property name="ObjectShortName">occupancy[4:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/mem" type="array">
+      <obj_property name="ElementShortName">mem[0:15][7:0]</obj_property>
+      <obj_property name="ObjectShortName">mem[0:15][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/wr_ptr" type="array">
+      <obj_property name="ElementShortName">wr_ptr[4:0]</obj_property>
+      <obj_property name="ObjectShortName">wr_ptr[4:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/rd_ptr" type="array">
+      <obj_property name="ElementShortName">rd_ptr[4:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_ptr[4:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/count" type="array">
+      <obj_property name="ElementShortName">count[4:0]</obj_property>
+      <obj_property name="ObjectShortName">count[4:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/rd_accept" type="logic">
+      <obj_property name="ElementShortName">rd_accept</obj_property>
+      <obj_property name="ObjectShortName">rd_accept</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/wr_accept" type="logic">
+      <obj_property name="ElementShortName">wr_accept</obj_property>
+      <obj_property name="ObjectShortName">wr_accept</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/ADDR_WIDTH" type="array">
+      <obj_property name="ElementShortName">ADDR_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ADDR_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DUT/DEPTH" type="array">
+      <obj_property name="ElementShortName">DEPTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DEPTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/write_byte/value" type="array">
+      <obj_property name="ElementShortName">value[7:0]</obj_property>
+      <obj_property name="ObjectShortName">value[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/read_check/expected" type="array">
+      <obj_property name="ElementShortName">expected[7:0]</obj_property>
+      <obj_property name="ObjectShortName">expected[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/wr_en" type="logic">
+      <obj_property name="ElementShortName">wr_en</obj_property>
+      <obj_property name="ObjectShortName">wr_en</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/rd_en" type="logic">
+      <obj_property name="ElementShortName">rd_en</obj_property>
+      <obj_property name="ObjectShortName">rd_en</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/data_in" type="array">
+      <obj_property name="ElementShortName">data_in[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/data_out" type="array">
+      <obj_property name="ElementShortName">data_out[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_out[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/full" type="logic">
+      <obj_property name="ElementShortName">full</obj_property>
+      <obj_property name="ObjectShortName">full</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/empty" type="logic">
+      <obj_property name="ElementShortName">empty</obj_property>
+      <obj_property name="ObjectShortName">empty</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/overflow" type="logic">
+      <obj_property name="ElementShortName">overflow</obj_property>
+      <obj_property name="ObjectShortName">overflow</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/underflow" type="logic">
+      <obj_property name="ElementShortName">underflow</obj_property>
+      <obj_property name="ObjectShortName">underflow</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/occupancy" type="array">
+      <obj_property name="ElementShortName">occupancy[4:0]</obj_property>
+      <obj_property name="ObjectShortName">occupancy[4:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/model_mem" type="array">
+      <obj_property name="ElementShortName">model_mem[0:15][7:0]</obj_property>
+      <obj_property name="ObjectShortName">model_mem[0:15][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/head" type="array">
+      <obj_property name="ElementShortName">head[31:0]</obj_property>
+      <obj_property name="ObjectShortName">head[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/tail" type="array">
+      <obj_property name="ElementShortName">tail[31:0]</obj_property>
+      <obj_property name="ObjectShortName">tail[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/model_count" type="array">
+      <obj_property name="ElementShortName">model_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">model_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/random_choice" type="array">
+      <obj_property name="ElementShortName">random_choice[31:0]</obj_property>
+      <obj_property name="ObjectShortName">random_choice[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/random_data" type="array">
+      <obj_property name="ElementShortName">random_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">random_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/model_rd_accept" type="logic">
+      <obj_property name="ElementShortName">model_rd_accept</obj_property>
+      <obj_property name="ObjectShortName">model_rd_accept</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/model_wr_accept" type="logic">
+      <obj_property name="ElementShortName">model_wr_accept</obj_property>
+      <obj_property name="ObjectShortName">model_wr_accept</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/model_was_full" type="logic">
+      <obj_property name="ElementShortName">model_was_full</obj_property>
+      <obj_property name="ObjectShortName">model_was_full</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/model_was_empty" type="logic">
+      <obj_property name="ElementShortName">model_was_empty</obj_property>
+      <obj_property name="ObjectShortName">model_was_empty</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/expected_overflow" type="logic">
+      <obj_property name="ElementShortName">expected_overflow</obj_property>
+      <obj_property name="ObjectShortName">expected_overflow</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/expected_underflow" type="logic">
+      <obj_property name="ElementShortName">expected_underflow</obj_property>
+      <obj_property name="ObjectShortName">expected_underflow</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/expected_data" type="array">
+      <obj_property name="ElementShortName">expected_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">expected_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/ADDR_WIDTH" type="array">
+      <obj_property name="ElementShortName">ADDR_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ADDR_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_rx_fifo/DEPTH" type="array">
+      <obj_property name="ElementShortName">DEPTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DEPTH[31:0]</obj_property>
+   </wvobject>
+</wave_config>
