@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="spi_clock_sim.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_spi_clock_gen" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="36" />
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/DUT/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/DUT/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/DUT/enable" type="logic">
+      <obj_property name="ElementShortName">enable</obj_property>
+      <obj_property name="ObjectShortName">enable</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/DUT/clk_div" type="array">
+      <obj_property name="ElementShortName">clk_div[7:0]</obj_property>
+      <obj_property name="ObjectShortName">clk_div[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/DUT/cpol" type="logic">
+      <obj_property name="ElementShortName">cpol</obj_property>
+      <obj_property name="ObjectShortName">cpol</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/DUT/cpha" type="logic">
+      <obj_property name="ElementShortName">cpha</obj_property>
+      <obj_property name="ObjectShortName">cpha</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/DUT/sclk" type="logic">
+      <obj_property name="ElementShortName">sclk</obj_property>
+      <obj_property name="ObjectShortName">sclk</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/DUT/sample_tick" type="logic">
+      <obj_property name="ElementShortName">sample_tick</obj_property>
+      <obj_property name="ObjectShortName">sample_tick</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/DUT/shift_tick" type="logic">
+      <obj_property name="ElementShortName">shift_tick</obj_property>
+      <obj_property name="ObjectShortName">shift_tick</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/DUT/div_count" type="array">
+      <obj_property name="ElementShortName">div_count[7:0]</obj_property>
+      <obj_property name="ObjectShortName">div_count[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/DUT/DIV_WIDTH" type="array">
+      <obj_property name="ElementShortName">DIV_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DIV_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/run_mode/mode_cpol" type="array">
+      <obj_property name="ElementShortName">mode_cpol[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mode_cpol[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/run_mode/mode_cpha" type="array">
+      <obj_property name="ElementShortName">mode_cpha[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mode_cpha[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/run_mode/divider" type="array">
+      <obj_property name="ElementShortName">divider[31:0]</obj_property>
+      <obj_property name="ObjectShortName">divider[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/run_mode/cycles" type="array">
+      <obj_property name="ElementShortName">cycles[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cycles[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/run_mode/toggles" type="array">
+      <obj_property name="ElementShortName">toggles[31:0]</obj_property>
+      <obj_property name="ObjectShortName">toggles[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/run_mode/samples" type="array">
+      <obj_property name="ElementShortName">samples[31:0]</obj_property>
+      <obj_property name="ObjectShortName">samples[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/run_mode/shifts" type="array">
+      <obj_property name="ElementShortName">shifts[31:0]</obj_property>
+      <obj_property name="ObjectShortName">shifts[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/run_mode/j" type="array">
+      <obj_property name="ElementShortName">j[31:0]</obj_property>
+      <obj_property name="ObjectShortName">j[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/run_mode/previous_sclk" type="logic">
+      <obj_property name="ElementShortName">previous_sclk</obj_property>
+      <obj_property name="ObjectShortName">previous_sclk</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/run_mode/leading_edge" type="logic">
+      <obj_property name="ElementShortName">leading_edge</obj_property>
+      <obj_property name="ObjectShortName">leading_edge</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/run_mode/expected_sample" type="logic">
+      <obj_property name="ElementShortName">expected_sample</obj_property>
+      <obj_property name="ObjectShortName">expected_sample</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/run_mode/expected_shift" type="logic">
+      <obj_property name="ElementShortName">expected_shift</obj_property>
+      <obj_property name="ObjectShortName">expected_shift</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/run_mode/effective_divider" type="array">
+      <obj_property name="ElementShortName">effective_divider[31:0]</obj_property>
+      <obj_property name="ObjectShortName">effective_divider[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/enable" type="logic">
+      <obj_property name="ElementShortName">enable</obj_property>
+      <obj_property name="ObjectShortName">enable</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/clk_div" type="array">
+      <obj_property name="ElementShortName">clk_div[7:0]</obj_property>
+      <obj_property name="ObjectShortName">clk_div[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/cpol" type="logic">
+      <obj_property name="ElementShortName">cpol</obj_property>
+      <obj_property name="ObjectShortName">cpol</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/cpha" type="logic">
+      <obj_property name="ElementShortName">cpha</obj_property>
+      <obj_property name="ObjectShortName">cpha</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/sclk" type="logic">
+      <obj_property name="ElementShortName">sclk</obj_property>
+      <obj_property name="ObjectShortName">sclk</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/sample_tick" type="logic">
+      <obj_property name="ElementShortName">sample_tick</obj_property>
+      <obj_property name="ObjectShortName">sample_tick</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/shift_tick" type="logic">
+      <obj_property name="ElementShortName">shift_tick</obj_property>
+      <obj_property name="ObjectShortName">shift_tick</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_clock_gen/DIV_WIDTH" type="array">
+      <obj_property name="ElementShortName">DIV_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DIV_WIDTH[31:0]</obj_property>
+   </wvobject>
+</wave_config>
