@@ -5,3 +5,5 @@ xsim.dir/
 *.wdb
 *.vcd
 *.pb
+# Vivado generated archive files
+vivado_pid*.zip
