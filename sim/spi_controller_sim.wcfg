@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="spi_controller_sim.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_spi_controller" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="63" />
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/transfer_len" type="array">
+      <obj_property name="ElementShortName">transfer_len[15:0]</obj_property>
+      <obj_property name="ObjectShortName">transfer_len[15:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/tx_fifo_empty" type="logic">
+      <obj_property name="ElementShortName">tx_fifo_empty</obj_property>
+      <obj_property name="ObjectShortName">tx_fifo_empty</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/tx_fifo_rd_en" type="logic">
+      <obj_property name="ElementShortName">tx_fifo_rd_en</obj_property>
+      <obj_property name="ObjectShortName">tx_fifo_rd_en</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/rx_fifo_full" type="logic">
+      <obj_property name="ElementShortName">rx_fifo_full</obj_property>
+      <obj_property name="ObjectShortName">rx_fifo_full</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/rx_fifo_wr_en" type="logic">
+      <obj_property name="ElementShortName">rx_fifo_wr_en</obj_property>
+      <obj_property name="ObjectShortName">rx_fifo_wr_en</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/rx_fifo_data" type="array">
+      <obj_property name="ElementShortName">rx_fifo_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_fifo_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/tx_load" type="logic">
+      <obj_property name="ElementShortName">tx_load</obj_property>
+      <obj_property name="ObjectShortName">tx_load</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/tx_done" type="logic">
+      <obj_property name="ElementShortName">tx_done</obj_property>
+      <obj_property name="ObjectShortName">tx_done</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/rx_start" type="logic">
+      <obj_property name="ElementShortName">rx_start</obj_property>
+      <obj_property name="ObjectShortName">rx_start</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/rx_data" type="array">
+      <obj_property name="ElementShortName">rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/rx_data_valid" type="logic">
+      <obj_property name="ElementShortName">rx_data_valid</obj_property>
+      <obj_property name="ObjectShortName">rx_data_valid</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/clk_enable" type="logic">
+      <obj_property name="ElementShortName">clk_enable</obj_property>
+      <obj_property name="ObjectShortName">clk_enable</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/cs_n" type="logic">
+      <obj_property name="ElementShortName">cs_n</obj_property>
+      <obj_property name="ObjectShortName">cs_n</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/busy" type="logic">
+      <obj_property name="ElementShortName">busy</obj_property>
+      <obj_property name="ObjectShortName">busy</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/tx_underrun" type="logic">
+      <obj_property name="ElementShortName">tx_underrun</obj_property>
+      <obj_property name="ObjectShortName">tx_underrun</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/rx_overflow" type="logic">
+      <obj_property name="ElementShortName">rx_overflow</obj_property>
+      <obj_property name="ObjectShortName">rx_overflow</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/state" type="array">
+      <obj_property name="ElementShortName">state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">state[2:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/bytes_remaining" type="array">
+      <obj_property name="ElementShortName">bytes_remaining[15:0]</obj_property>
+      <obj_property name="ObjectShortName">bytes_remaining[15:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/tx_done_seen" type="logic">
+      <obj_property name="ElementShortName">tx_done_seen</obj_property>
+      <obj_property name="ObjectShortName">tx_done_seen</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/rx_valid_seen" type="logic">
+      <obj_property name="ElementShortName">rx_valid_seen</obj_property>
+      <obj_property name="ObjectShortName">rx_valid_seen</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/COUNT_WIDTH" type="array">
+      <obj_property name="ElementShortName">COUNT_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">COUNT_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/IDLE" type="array">
+      <obj_property name="ElementShortName">IDLE[2:0]</obj_property>
+      <obj_property name="ObjectShortName">IDLE[2:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/READ_TX" type="array">
+      <obj_property name="ElementShortName">READ_TX[2:0]</obj_property>
+      <obj_property name="ObjectShortName">READ_TX[2:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/LOAD_TX" type="array">
+      <obj_property name="ElementShortName">LOAD_TX[2:0]</obj_property>
+      <obj_property name="ObjectShortName">LOAD_TX[2:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/TRANSFER" type="array">
+      <obj_property name="ElementShortName">TRANSFER[2:0]</obj_property>
+      <obj_property name="ObjectShortName">TRANSFER[2:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/STORE_RX" type="array">
+      <obj_property name="ElementShortName">STORE_RX[2:0]</obj_property>
+      <obj_property name="ObjectShortName">STORE_RX[2:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DUT/FINISH" type="array">
+      <obj_property name="ElementShortName">FINISH[2:0]</obj_property>
+      <obj_property name="ObjectShortName">FINISH[2:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/start_transaction/length" type="array">
+      <obj_property name="ElementShortName">length[15:0]</obj_property>
+      <obj_property name="ObjectShortName">length[15:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/wait_for_transfer/timeout" type="array">
+      <obj_property name="ElementShortName">timeout[31:0]</obj_property>
+      <obj_property name="ObjectShortName">timeout[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/complete_byte/value" type="array">
+      <obj_property name="ElementShortName">value[7:0]</obj_property>
+      <obj_property name="ObjectShortName">value[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/wait_for_done/timeout" type="array">
+      <obj_property name="ElementShortName">timeout[31:0]</obj_property>
+      <obj_property name="ObjectShortName">timeout[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/transfer_len" type="array">
+      <obj_property name="ElementShortName">transfer_len[15:0]</obj_property>
+      <obj_property name="ObjectShortName">transfer_len[15:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/tx_fifo_empty" type="logic">
+      <obj_property name="ElementShortName">tx_fifo_empty</obj_property>
+      <obj_property name="ObjectShortName">tx_fifo_empty</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/tx_fifo_rd_en" type="logic">
+      <obj_property name="ElementShortName">tx_fifo_rd_en</obj_property>
+      <obj_property name="ObjectShortName">tx_fifo_rd_en</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/rx_fifo_full" type="logic">
+      <obj_property name="ElementShortName">rx_fifo_full</obj_property>
+      <obj_property name="ObjectShortName">rx_fifo_full</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/rx_fifo_wr_en" type="logic">
+      <obj_property name="ElementShortName">rx_fifo_wr_en</obj_property>
+      <obj_property name="ObjectShortName">rx_fifo_wr_en</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/rx_fifo_data" type="array">
+      <obj_property name="ElementShortName">rx_fifo_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_fifo_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/tx_load" type="logic">
+      <obj_property name="ElementShortName">tx_load</obj_property>
+      <obj_property name="ObjectShortName">tx_load</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/tx_done" type="logic">
+      <obj_property name="ElementShortName">tx_done</obj_property>
+      <obj_property name="ObjectShortName">tx_done</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/rx_start" type="logic">
+      <obj_property name="ElementShortName">rx_start</obj_property>
+      <obj_property name="ObjectShortName">rx_start</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/rx_data" type="array">
+      <obj_property name="ElementShortName">rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/rx_data_valid" type="logic">
+      <obj_property name="ElementShortName">rx_data_valid</obj_property>
+      <obj_property name="ObjectShortName">rx_data_valid</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/clk_enable" type="logic">
+      <obj_property name="ElementShortName">clk_enable</obj_property>
+      <obj_property name="ObjectShortName">clk_enable</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/cs_n" type="logic">
+      <obj_property name="ElementShortName">cs_n</obj_property>
+      <obj_property name="ObjectShortName">cs_n</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/busy" type="logic">
+      <obj_property name="ElementShortName">busy</obj_property>
+      <obj_property name="ObjectShortName">busy</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/tx_underrun" type="logic">
+      <obj_property name="ElementShortName">tx_underrun</obj_property>
+      <obj_property name="ObjectShortName">tx_underrun</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/rx_overflow" type="logic">
+      <obj_property name="ElementShortName">rx_overflow</obj_property>
+      <obj_property name="ObjectShortName">rx_overflow</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/read_count" type="array">
+      <obj_property name="ElementShortName">read_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">read_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/write_count" type="array">
+      <obj_property name="ElementShortName">write_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">write_count[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/received_bytes" type="array">
+      <obj_property name="ElementShortName">received_bytes[0:15][7:0]</obj_property>
+      <obj_property name="ObjectShortName">received_bytes[0:15][7:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/DATA_WIDTH" type="array">
+      <obj_property name="ElementShortName">DATA_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DATA_WIDTH[31:0]</obj_property>
+   </wvobject>
+   <wvobject db_ref_id="1" fp_name="/tb_spi_controller/COUNT_WIDTH" type="array">
+      <obj_property name="ElementShortName">COUNT_WIDTH[31:0]</obj_property>
+      <obj_property name="ObjectShortName">COUNT_WIDTH[31:0]</obj_property>
+   </wvobject>
+</wave_config>
